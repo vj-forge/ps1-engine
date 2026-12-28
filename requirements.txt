@@ -1,0 +1,5 @@
+numpy
+scipy
+pillow>=9.1
+imageio-ffmpeg
+ziglang
