@@ -15,7 +15,7 @@ Animated scenes with the look of the first PlayStation, made only with code. You
 Python 3.10 or newer.
 
 ```
-git clone https://github.com/zerobertoq26/ps1-engine.git
+git clone https://github.com/vj-forge/ps1-engine.git
 cd ps1-engine
 pip install -r requirements.txt
 ```
